@@ -82,6 +82,9 @@ jobs:
       - name: Проверить JavaScript панели
         run: for f in studio/web/*.js; do node --check "$f"; done
 
+      - name: Номер сборки в описании
+        run: sed -i "0,/^## Сборка [0-9]* —/s//## Сборка ${AI_WORD_BUILD} —/" studio/CHANGES.ru.md
+
       - name: Собрать сайт
         run: |
           export CRAFT_I18N_DIR="$GITHUB_WORKSPACE/craft-i18n" CRAFT_I18N_REQUIRED=1
