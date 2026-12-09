@@ -84,7 +84,7 @@ jobs:
 
       - name: Собрать сайт
         run: |
-          export CRAFT_I18N_DIR="$(studio/build/i18n.sh "$GITHUB_WORKSPACE/craft-i18n" "$RUNNER_TEMP/i18n")"
+          export CRAFT_I18N_DIR="$GITHUB_WORKSPACE/craft-i18n" CRAFT_I18N_REQUIRED=1
           export AI_WORD_FONTS_DIR="$RUNNER_TEMP/fonts"
           export AI_WORD_DICT_DIR="$RUNNER_TEMP/dict"
           studio/build/package.sh

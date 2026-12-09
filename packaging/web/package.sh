@@ -18,6 +18,7 @@ HERE="$ROOT/packaging/web"
 
 if [[ "${1:-}" != "--skip-build" ]]; then
   command -v trunk >/dev/null || { echo "error: trunk not found (cargo install trunk --locked)" >&2; exit 1; }
+  python3 "$ROOT/studio/build/prepare.py"
   (cd "$ROOT/apps/wordcraft-web" && trunk build --release)
   (cd "$ROOT/apps/wordcraft-web-boot" && trunk build --release)
 fi
@@ -61,6 +62,8 @@ if [[ -d "$APP/fonts" ]]; then cp -R "$APP/fonts" "$WORK/$NAME/"; fi
 # The fixed name stays too, for a page from before (its boot module imports that).
 GLUE_NAME="ai-word-${STEM#wordcraft-web-}.js"
 cp "$GLUE" "$WORK/$NAME/app/$GLUE_NAME"
+# JavaScript the glue imports by relative path (wasm-bindgen snippets: eframe's text input helper).
+if [ -d "$APP/snippets" ]; then cp -R "$APP/snippets" "$WORK/$NAME/app/"; fi
 cp "$GLUE" "$WORK/$NAME/app/ai-word.js"
 # The parts keep the content hash, so they can be cached forever. Their extension is one no server
 # knows: a server that recognised gzip might decode or label it, and the page inflates the parts.

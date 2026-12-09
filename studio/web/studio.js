@@ -40,7 +40,48 @@
   const PT_PER_CM = 28.3465;
 
   // ------------------------------------------------------------------ мост к редактору
-  const VC = () => window.aiword;
+  // Свежий редактор сам даёт странице window.wordcraft (команды, как у настольного канала управления) и режим
+  // «хозяина» (data-host="page" на холсте): файлы открываются и сохраняются событиями wordcraft:* на холсте.
+  // Здесь из них собирается прежний window.aiword, которым пользуется остальная панель.
+  const HOME_MARK = 'https://studio.invalid/home';
+  const nativeOpen = window.open.bind(window);
+  window.open = function (url, ...rest) {
+    const u = String(url || '');
+    if (u.startsWith(HOME_MARK)) { location.href = (window.STUDIO_CONFIG && window.STUDIO_CONFIG.homeUrl) || '../'; return null; }
+    if (/^(https?:)?\/\//i.test(u) && !u.startsWith(location.origin)) return null;
+    return nativeOpen(url, ...rest);
+  };
+  const CANVAS = () => document.getElementById('wordcraft_canvas');
+  function bridge() {
+    const g = window.wordcraft, c = CANVAS();
+    if (window.aiword || !g || typeof g.request !== 'function' || !c) return window.aiword;
+    c.addEventListener('wordcraft:save', (e) => {
+      const d = e.detail || {};
+      const bytes = d.bytes instanceof Uint8Array ? d.bytes.slice() : (d.bytes ? new Uint8Array(d.bytes) : null);
+      if (!bytes) return;
+      const name = String(d.name || 'file');
+      // Документ — в «Мои файлы»; экспорт (PDF, картинки и другое) — на компьютер.
+      if (d.export || !/\.(docx|docm|dotx|dotm|doc|odt|rtf|txt|md|html?)$/i.test(name)) {
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([bytes]));
+        a.download = name;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+        return;
+      }
+      window.dispatchEvent(new CustomEvent('aiword:save', { detail: { name, saveAs: !!d.saveAs, bytes } }));
+    });
+    c.addEventListener('wordcraft:dirty', (e) => window.dispatchEvent(new CustomEvent('aiword:dirty', { detail: { dirty: !!(e.detail && e.detail.dirty) } })));
+    c.addEventListener('wordcraft:failed', (e) => { try { toast((e.detail && e.detail.error) || 'Не удалось открыть файл', true); } catch { /* панель ещё не готова */ } });
+    window.aiword = {
+      request: (method, params) => g.request(method, params ?? {}),
+      screenshot: () => (typeof g.screenshot === 'function' ? g.screenshot({}) : g.request('ui.screenshot', { inline: true })),
+      open: async (name, bytes) => { c.dispatchEvent(new CustomEvent('wordcraft:open', { detail: { name, bytes } })); },
+      takesSaves: true,
+    };
+    return window.aiword;
+  }
+  const VC = () => window.aiword || bridge();
   const PC = {
     ready: () => !!(VC() && typeof VC().request === 'function'),
     async call(method, params) {
@@ -1325,6 +1366,7 @@
     async function add(name, url) {
       const r = await fetch(url, { credentials: 'same-origin' });
       if (!r.ok) throw new Error('HTTP ' + r.status);
+      if (typeof VC().addFont !== 'function') return; // свежий редактор берёт шрифты сам
       const res = VC().addFont(name, new Uint8Array(await r.arrayBuffer()));
       if (res && Array.isArray(res.families)) loaded.push(...res.families);
     }
@@ -1345,7 +1387,7 @@
       // Русская орфография: словарь Hunspell из папки dictionaries/ (в браузере системных словарей нет).
       try {
         const [aff, dic] = await Promise.all(['ru_RU.aff', 'ru_RU.dic'].map((f) => fetch('dictionaries/' + f).then((r) => (r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status))))));
-        VC().addDictionary('ru', aff, dic);
+        if (typeof VC().addDictionary === 'function') VC().addDictionary('ru', aff, dic);
       } catch (e) { console.warn('AI Текст: русский словарь не загрузился', e); }
       return loaded;
     }
@@ -1727,7 +1769,9 @@
   }
   async function setTheme(themeId) {
     applyPanelTheme(themeId);
-    if (PC.ready()) await PC.call('ui.theme', { value: themeId }).catch(() => {});
+    store.set('theme', themeId);
+    // Фирменная: панель и рамка страницы в цветах Dewiar, сам редактор — тёмный.
+    if (PC.ready()) await PC.exec('ui.theme', { value: themeId === 'brand' ? 'dark' : themeId }).catch(() => {});
   }
   // Тема, которая сейчас в редакторе, как бы её ни выбрали (Файл › Параметры, список в панели).
   async function watchTheme() {
@@ -1736,7 +1780,7 @@
         try {
           const ui = await PC.call('ui.inspect');
           const id = ui && ui.ui && ui.ui.theme;
-          if (typeof id === 'string') applyPanelTheme(id.toLowerCase());
+          if (typeof id === 'string') { const t = id.toLowerCase(); applyPanelTheme(t === 'dark' && store.get('theme', 'brand') === 'brand' ? 'brand' : t); }
           // Заголовок вкладки браузера — имя документа (окно браузера редактор сам не переименует).
           if (ui && typeof ui.title === 'string') document.title = ui.title ? `${ui.title}${ui.dirty ? ' •' : ''} — AI Текст` : 'AI Текст';
         } catch { /* не важно */ }
@@ -1820,6 +1864,7 @@
     root.classList.add('ready');
     if (store.get('open', CFG.openOnStart)) setOpen(true);
     commands().catch(() => {});
+    setTheme(store.get('theme', 'brand'));
     watchTheme();
     Gallery.start();
     fonts.then((f) => { if (f.length) console.info('AI Текст: шрифты', f.join(', ')); });
