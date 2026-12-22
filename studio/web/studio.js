@@ -79,6 +79,9 @@
       screenshot: async () => { try { return await g.screenshot(); } catch { return g.request('ui.screenshot', {}); } },
       open: async (name, bytes) => { c.dispatchEvent(new CustomEvent('wordcraft:open', { detail: { name, bytes } })); },
       takesSaves: true,
+      // Шрифты и словарь передаёт наш мост (studio/bridge/studio_bridge.rs).
+      addFont: (name, bytes) => { const n = window.__aiwordNative; return { families: n && n.addFont ? String(n.addFont(name, bytes) || '').split('\n').filter(Boolean) : [] }; },
+      addDictionary: (lang, aff, dic) => { const n = window.__aiwordNative; return !!(n && n.addDictionary && n.addDictionary(lang, aff, dic)); },
     };
     return window.aiword;
   }
@@ -522,7 +525,12 @@
     menu.innerHTML = '<div class="st-menu-title">Шагов подряд в «Сделай»</div>'
       + STEP_CHOICES.map((n) => `<button role="menuitemradio" aria-checked="${n === cur}" data-steps="${n}">${n ? n : 'Без ограничений'}</button>`).join('')
       + '<hr><label class="st-menu-check"><input type="checkbox" data-k="agentConfirm"' + (askBeforeRisky() ? ' checked' : '') + '><span>Спрашивать перед удалением, закрытием и сбросом</span></label>'
-      + '<label class="st-menu-check"><input type="checkbox" data-k="agentLook"' + (store.get('agentLook', true) ? ' checked' : '') + '><span>Смотреть на результат после каждой серии шагов (если включён «глаз»)</span></label>';
+      + '<label class="st-menu-check"><input type="checkbox" data-k="agentLook"' + (store.get('agentLook', true) ? ' checked' : '') + '><span>Смотреть на результат после каждой серии шагов (если включён «глаз»)</span></label>'
+      + (typeof window.queryLocalFonts === 'function' ? '<button class="st-mini" data-fonts>Подключить шрифты моего компьютера</button>' : '');
+    const fontsBtn = menu.querySelector('[data-fonts]');
+    if (fontsBtn) fontsBtn.onclick = async () => {
+      try { await PC.exec('font.loadSystem'); toast('Шрифты загружаются — они появятся в списке «Шрифт» через несколько секунд.'); } catch (e) { toast('Не удалось подключить шрифты: ' + e.message, true); }
+    };
     menu.querySelectorAll('[data-steps]').forEach((b) => { b.onclick = () => { store.set('agentSteps', Number(b.dataset.steps)); renderAgentMenu(); }; });
     menu.querySelectorAll('input[data-k]').forEach((c) => { c.onchange = () => store.set(c.dataset.k, c.checked); });
   }
@@ -1420,7 +1428,6 @@
     async function add(name, url) {
       const r = await fetch(url, { credentials: 'same-origin' });
       if (!r.ok) throw new Error('HTTP ' + r.status);
-      if (typeof VC().addFont !== 'function') return; // свежий редактор берёт шрифты сам
       const res = VC().addFont(name, new Uint8Array(await r.arrayBuffer()));
       if (res && Array.isArray(res.families)) loaded.push(...res.families);
     }
@@ -1443,6 +1450,10 @@
         const [aff, dic] = await Promise.all(['ru_RU.aff', 'ru_RU.dic'].map((f) => fetch('dictionaries/' + f).then((r) => (r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status))))));
         if (typeof VC().addDictionary === 'function') VC().addDictionary('ru', aff, dic);
       } catch (e) { console.warn('AI Текст: русский словарь не загрузился', e); }
+      // Шрифты компьютера: разрешение браузера уже дано — подключаем при каждом открытии.
+      try {
+        if (typeof window.queryLocalFonts === 'function' && (await navigator.permissions.query({ name: 'local-fonts' })).state === 'granted') await PC.exec('font.loadSystem');
+      } catch { /* браузер без доступа к шрифтам */ }
       return loaded;
     }
     return { start, families: () => loaded.slice() };
@@ -1922,6 +1933,13 @@
     watchTheme();
     Gallery.start();
     fonts.then((f) => { if (f.length) console.info('AI Текст: шрифты', f.join(', ')); });
+    // Новые документы — на русском: иначе орфография проверяется по английскому словарю.
+    if (!store.get('langRu', false)) {
+      try {
+        const d = await PC.call('document.inspect', { text: false });
+        if (!d || !d.dirty) { await PC.exec('review.language', { lang: 'ru-RU', default: true }); store.set('langRu', true); }
+      } catch { /* нет документа — в следующий раз */ }
+    }
   }
 
   // >>> feedback-kit 2 >>> (общий для всех программ: правится в ai-word/studio/build/feedback-kit, ставится apply.py)

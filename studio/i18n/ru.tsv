@@ -14,3 +14,860 @@
 	A copy lands in the browser's Downloads folder. The document in My Files stays as it is.	Копия попадёт в папку загрузок браузера. Документ в «Моих файлах» не меняется.
 	Download as PDF	Скачать в PDF
 	A PDF copy for reading and printing lands in the browser's Downloads folder.	Копия в PDF для чтения и печати попадёт в папку загрузок браузера.
+	Removed {name} from the recent list	«{name}» убран из списка последних
+	Removed {count} documents from the recent list	Убрано из списка последних документов: {count}
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	Не удалось сохранить «{name}», поэтому документ остался открытым и ничего не потеряно: {error}
+	Could not save the preferences: {error}	Не удалось сохранить настройки: {error}
+	View and edit the document's custom properties.	Просмотр и изменение настраиваемых свойств документа.
+	Text cursor	Текстовый курсор
+	Comment on: {text}	Примечание к: {text}
+	Context Menu	Контекстное меню
+	Equation options	Параметры уравнения
+	Equation frame	Рамка уравнения
+	Table gridlines	Сетка таблицы
+	Highlighter off: {error}	Выделение цветом выключено: {error}
+	Current Document	Текущий документ
+	This link is not a valid web or email address	Это неправильный адрес сайта или почты
+	Inserted	Вставлено
+	Exit Focus	Выйти из фокуса
+	Exit Focus (Esc)	Выйти из фокуса (Esc)
+	Status count	Счётчик в строке состояния
+	{language} (dictionary unreadable)	{language} (словарь не читается)
+	Shown in substitute fonts. Click for details.	Показано другими шрифтами. Щёлкните, чтобы узнать подробности.
+	Missing fonts	Отсутствующие шрифты
+	Not installed — shown as	Не установлен — показан как
+	Get the Missing Fonts…	Получить отсутствующие шрифты…
+	Text Size	Размер текста
+	set your name in File › Options	укажите имя в «Файл › Параметры»
+	{chars} characters	Знаков: {chars}
+	{selected} of {chars} characters	Знаков: {selected} из {chars}
+	{chars} characters (no spaces)	Знаков без пробелов: {chars}
+	{selected} of {chars} characters (no spaces)	Знаков без пробелов: {selected} из {chars}
+	Check box	Флажок
+	Choose item	Выберите элемент
+	Radio choice	Переключатель
+	Content controls	Элементы управления содержимым
+	Choose date	Выберите дату
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	Обрезка на странице работает с неповёрнутыми рисунками: сначала задайте поворот 0° или используйте поля обрезки
+	Picture source	Источник рисунка
+	Use a key combination with Ctrl, Alt or a function key.	Используйте сочетание с Ctrl, Alt или функциональной клавишей.
+	Bullet character	Знак маркера
+	Symbol…	Символ…
+	Chart types	Типы диаграмм
+	Chart data	Данные диаграммы
+	Default format saved.	Формат по умолчанию сохранён.
+	Default (field language)	По умолчанию (язык поля)
+	Order	Порядок
+	The number must be a divisor of {max}.	Число должно быть делителем {max}.
+	Separate text with	Разделитель текста
+	Mark the whole document as:	Отметить весь документ как:
+	Apply to the whole document	Применить ко всему документу
+	Nothing of this type in the document.	В документе нет ничего этого типа.
+	Cross-reference text:	Текст перекрёстной ссылки:
+	Bookmark:	Закладка:
+	Corporate Author	Организация-автор
+	{status} (not compared: {items})	{status} (не сравнивалось: {items})
+	Automatically add words to list (First Letter)	Автоматически добавлять слова в список (первая буква)
+	Automatically add words to list (INitial CAps)	Автоматически добавлять слова в список (ДВе ПРописные)
+	*Bold* and _italic_ as real formatting	*Полужирный* и _курсив_ как настоящее форматирование
+	Add a period with double-space	Ставить точку по двойному пробелу
+	Built-in Heading styles	Встроенные стили заголовков
+	Automatically as you type	Автоматически при вводе
+	Set left- and first-indent with tabs and backspaces	Задавать отступы клавишами Tab и Backspace
+	Shape color	Цвет фигуры
+	Style Color	Цвет стиля
+	Zoom to	Масштаб
+	Hidden text is not shown unless you display it.	Скрытый текст не виден, пока вы его не отобразите.
+	Property names are 1–{max} characters.	Имя свойства — от 1 до {max} знаков.
+	Property values are at most {max} bytes.	Значение свойства — не больше {max} байт.
+	Only text properties can be changed.	Изменять можно только текстовые свойства.
+	Select a property to change.	Выберите свойство.
+	Custom Properties	Настраиваемые свойства
+	This document has no custom properties.	В документе нет настраиваемых свойств.
+	Text properties only: Word's number, date and yes-no types aren't offered.	Только текстовые свойства: числа, даты и «да/нет» не поддерживаются.
+	Preferred width	Предпочтительная ширина
+	Indent from left	Отступ слева
+	Text wrapping	Обтекание текстом
+	Around	Вокруг
+	Table direction	Направление таблицы
+	Specify height	Задать высоту
+	Row height is	Высота строки
+	Vertical alignment	Вертикальное выравнивание
+	Bookmarks	Закладки
+	<<Selection in document>>	<<Выделенное в документе>>
+	That place is no longer in the document.	Этого места в документе уже нет.
+	Stop recording first	Сначала остановите запись
+	Stop Recording	Остановить запись
+	Record…	Записать…
+	Macro name:	Имя макроса:
+	There are no macros yet. Record one to add it here.	Макросов пока нет. Запишите макрос, и он появится здесь.
+	Recipients	Получатели
+	Sheets	Листы
+	Records	Записи
+	Address part	Часть адреса
+	Address parts	Части адреса
+	Discard the recovery copy of {name}?	Удалить копию для восстановления «{name}»?
+	Discard recovery copy	Удалить копию
+	This cannot be undone. Your original file stays unchanged.	Отменить это нельзя. Исходный файл не изменится.
+	Radio choices will become locked labels in the Word copy.	В копии для Word переключатели станут закреплёнными надписями.
+	Export radio choices	Экспорт переключателей
+	Save as ODT to keep the radio groups editable.	Чтобы группы переключателей остались рабочими, сохраните в ODT.
+	Export copy	Экспортировать копию
+	Reclaim temporary save backups?	Освободить место от временных копий?
+	Reclaim	Освободить
+	This object holds {name}.	В этом объекте — {name}.
+	Embedded file	Внедрённый файл
+	Opening embedded files isn't available on this system yet. You can save a copy.	Открывать внедрённые файлы здесь пока нельзя. Сохраните копию.
+	This kind of file can only be saved, not opened from the document.	Такой файл можно только сохранить, открыть из документа нельзя.
+	Open With…	Открыть с помощью…
+	Number of columns	Число столбцов
+	Number of rows	Число строк
+	Field codes	Коды полей
+	Field Code	Код поля
+	Put the caret in a table first.	Сначала поставьте курсор в таблицу.
+	Table styles are edited from Table Design.	Стили таблиц меняются на вкладке «Конструктор таблиц».
+	Unicode	Юникод
+	{name} (embedded)	{name} (внедрён)
+	The document changed while the file dialog was open.	Пока было открыто окно файла, документ изменился.
+	No new sources in that file	В этом файле нет новых источников
+	Imported 1 source	Импортирован 1 источник
+	That is an open document. Choose another name for the embedded file.	Это открытый документ. Выберите другое имя.
+	Saved {path}	Сохранено: {path}
+	The document changed. Choose Export again to confirm the current document.	Документ изменился. Нажмите «Экспорт» ещё раз.
+	Word template	Шаблон Word
+	An export is still in progress. Try again when it finishes.	Экспорт ещё идёт. Повторите, когда он закончится.
+	Downloading {name}	Загружается {name}
+	Check your browser for the font download page.	Страница загрузки шрифта открылась в браузере.
+	Get the Missing Fonts	Получить отсутствующие шрифты
+	Don't show this again	Больше не показывать
+	Shown as {fonts} · {publisher}	Показан как {fonts} · {publisher}
+	Its licence limits who may use it: read the terms first.	Лицензия ограничивает, кто может им пользоваться: сначала прочитайте условия.
+	Then add it to WordCraft	Затем добавьте его в программу
+	Download the font. If it comes as a .zip file, unpack it.	Скачайте шрифт. Если это файл .zip, распакуйте его.
+	Pick the font files:	Выберите файлы шрифта:
+	Select a shape, text box or drawing canvas to format it.	Чтобы задать формат, выберите фигуру, надпись или полотно.
+	Layout & Properties	Макет и свойства
+	No line	Нет линии
+	Solid line	Сплошная линия
+	Dash type	Тип штриха
+	Cap type	Тип окончания
+	Text direction	Направление текста
+	Lasso selection	Выделение лассо
+	Highlighter off	Выделение цветом выключено
+	Old menu keys	Клавиши старого меню
+	Couldn't get the list of languages: {error}	Не удалось получить список языков: {error}
+	Couldn't install: {error}	Не удалось установить: {error}
+	Couldn't remove: {error}	Не удалось удалить: {error}
+	{language} proofing isn't installed.	Проверка правописания для языка «{language}» не установлена.
+	Install ({size})	Установить ({size})
+	Installing… {percent}%	Установка… {percent} %
+	Install	Установить
+	Getting the list of languages…	Загружается список языков…
+	Licence: {licence}. Source: {source}	Лицензия: {licence}. Источник: {source}
+	Own name and code	Своё имя и код
+	Language packs aren't available in the browser.	Языковые пакеты в браузере недоступны.
+	Languages	Языки
+	Language data	Языковые данные
+	The spelling and hyphenation data WordCraft uses, and their licences.	Данные правописания и переносов и их лицензии.
+	Markdown Source	Исходный текст Markdown
+	Markdown Source takes up to 2 MB of text	Исходный текст Markdown — не больше 2 МБ
+	Turning object	Поворот объекта
+	Picked objects	Выбранные объекты
+	Text box frame	Рамка надписи
+	Object frame	Рамка объекта
+	Connection sites	Точки соединения
+	Opening embedded files isn't available on this system yet. Save a copy instead.	Открывать внедрённые файлы здесь пока нельзя. Сохраните копию.
+	Couldn't make a copy to open: {error}	Не удалось сделать копию для открытия: {error}
+	Choose an app to open the file with.	Выберите программу для файла.
+	Screen paper color:	Цвет бумаги на экране:
+	Screen text smoothing:	Сглаживание текста на экране:
+	Tell me when a document's missing fonts can be downloaded	Сообщать, если отсутствующие шрифты документа можно скачать
+	Status bar	Строка состояния
+	Status bar count:	Счётчик в строке состояния:
+	You can also right-click the count in the status bar to change it.	Счётчик можно сменить и правой кнопкой мыши в строке состояния.
+	Dictionary file:	Файл словаря:
+	Default local file location:	Папка по умолчанию:
+	Open, and Save As for a document you have not saved yet, start in this folder.	«Открыть» и «Сохранить как» для нового документа начинаются с этой папки.
+	Animation effects are turned off because the window is drawn using software rendering.	Анимация выключена: окно рисуется без видеокарты.
+	Adjust spaces when pasting after punctuation	Исправлять пробелы при вставке после знаков препинания
+	Applies the next time WordCraft starts.	Подействует при следующем запуске.
+	Mouse wheel scroll speed:	Скорость прокрутки колесом:
+	Touchpad scroll speed:	Скорость прокрутки тачпадом:
+	Scrolling	Прокрутка
+	Not set: the system's choice	Не задано: как в системе
+	{language}: {file} (unreadable: {reason})	{language}: {file} (не читается: {reason})
+	Spanish (Latin America)	Испанский (Латинская Америка)
+	Spanish (Uruguay)	Испанский (Уругвай)
+	Gujarati	Гуджарати
+	Reopen this comment to recover its draft.	Откройте это примечание ещё раз, чтобы вернуть черновик.
+	This comment is resolved. Reopen it to save the draft.	Примечание закрыто. Откройте его снова, чтобы сохранить черновик.
+	The comment was removed. Its draft could not be saved.	Примечание удалено. Черновик сохранить не удалось.
+	Task Panes	Области задач
+	Contextual	Контекстные
+	Historical	Исторические
+	Discretionary	Дополнительные
+	Navigation views	Виды навигации
+	The picture on the clipboard couldn't be read: {error}	Не удалось прочитать рисунок из буфера обмена: {error}
+	Sheet {page} of {pages}	Лист {page} из {pages}
+	The preview could not be drawn	Не удалось показать просмотр
+	Previous sheet	Предыдущий лист
+	Next sheet	Следующий лист
+	Printer Properties…	Свойства принтера…
+	Cancel printing	Отменить печать
+	Pages in the range	Страницы диапазона
+	Pages per sheet	Страниц на листе
+	Booklets: duplex on the short edge. Blank pages are added at the end.	Брошюры: двусторонняя печать по короткому краю. В конец добавляются пустые страницы.
+	Scale to paper size	По размеру бумаги
+	Choose a paper size from the selected printer.	Выберите размер бумаги выбранного принтера.
+	Printing cancelled. Nothing was sent to the printer.	Печать отменена. На принтер ничего не отправлено.
+	The driver did not return settings for the selected printer.	Драйвер не вернул настройки принтера.
+	Could not open printer properties: {error}	Не удалось открыть свойства принтера: {error}
+	The document or selection changed. Check again to continue.	Документ или выделение изменились. Проверьте ещё раз, чтобы продолжить.
+	Check Again	Проверить ещё раз
+	Not in Dictionary	Нет в словаре
+	Suggestions	Варианты
+	Change…	Заменить…
+	Add to AutoCorrect	Добавить в автозамену
+	AutoCorrect Options…	Параметры автозамены…
+	More options	Другие параметры
+	Ignore Once	Пропустить
+	Change to:	Заменить на:
+	Set the colors in the Text Pane to use custom colors.	Чтобы использовать свои цвета, задайте их в области текста.
+	Type a size in any unit, such as 3 cm or 300 px.	Введите размер в любых единицах, например 3 см или 300 пикс.
+	Style Sets	Наборы стилей
+	Define New Bullet…	Определить новый маркер…
+	Paragraph\nTools	Работа с\nабзацем
+	Paragraph Tools	Работа с абзацем
+	Fit\nOne Page	На одну\nстраницу
+	Before	До
+	After	После
+	Record	Запись
+	Frames and effects	Рамки и эффекты
+	Picture border	Граница рисунка
+	Provider	Поставщик
+	Citation Provider	Поставщик цитат
+	Delete All Comments in Document	Удалить все примечания в документе
+	Delete All Resolved Comments	Удалить все закрытые примечания
+	Accept and Move to Next	Принять и перейти к следующему
+	Accept All Changes and Stop Tracking	Принять все изменения и отключить отслеживание
+	Reject and Move to Next	Отклонить и перейти к следующему
+	Reject All Changes and Stop Tracking	Отклонить все изменения и отключить отслеживание
+	Check for\nUpdates…	Проверить\nобновления…
+	Expand Selection	Расширить выделение
+	Sepia	Сепия
+	Inverse	Инверсия
+	Page color	Цвет страницы
+	Close\nOutline View	Закрыть\nрежим структуры
+	Update check is not supported in the web browser.	Проверка обновлений в браузере не нужна.
+	Try again	Повторить
+	See who this is shared with, and invite somebody	Кому открыт доступ; пригласить
+	My files	Мои файлы
+	read-only	только чтение
+	File name	Имя файла
+	Keep editing	Продолжить правку
+	Reading only	Только чтение
+	All Layers no Adjustments	Все слои без корректирующих
+	Current & Below no Adjustments	Активный и ниже без корректирующих
+	Delete stop	Удалить точку
+	Selected stop	Выбранная точка
+	Stop color	Цвет точки
+	Rule	Правило
+	Set base color to the current color	Сделать текущий цвет основным
+	Harmony colors	Гармония цветов
+	Variations	Вариации
+	Shades	Тени
+	Tints	Оттенки
+	Muted	Приглушённые
+	Vivid	Яркие
+	Complementary	Дополнительные
+	Complementary 2	Дополнительные 2
+	Split Complementary	Раздельно-дополнительные
+	Left Complement	Левый дополнительный
+	Right Complement	Правый дополнительный
+	Analogous	Аналогичные
+	Analogous 2	Аналогичные 2
+	Triad	Триада
+	Triad 2	Триада 2
+	Triad 3	Триада 3
+	Tetrad	Тетрада
+	Tetrad 2	Тетрада 2
+	Tetrad 3	Тетрада 3
+	Compound	Составные
+	Compound 2	Составные 2
+	High Contrast	Высокий контраст
+	High Contrast 2	Высокий контраст 2
+	High Contrast 3	Высокий контраст 3
+	Pentagram	Пентаграмма
+	Warm Filter	Тёплый фильтр
+	Cool Filter	Холодный фильтр
+	Teal & Orange	Бирюзовый и оранжевый
+	Day for Night	День как ночь
+	Mono High Contrast	Монохром, высокий контраст
+	Picture	Картинка
+	Edit color	Изменить цвет
+	Invalid color	Недопустимый цвет
+	Detach style	Отсоединить стиль
+	Detach variable	Отсоединить переменную
+	Color styles	Стили цвета
+	Color Picker…	Палитра цветов…
+	Color Ramp	Цветовая шкала
+	Foreground color	Основной цвет
+	Background color	Фоновый цвет
+	Hex color	Код цвета
+	Swap fill and stroke	Поменять заливку и обводку
+	Default fill and stroke	Заливка и обводка по умолчанию
+	New color	Новый цвет
+	Restore current color	Вернуть текущий цвет
+	Sample color from the screen	Взять цвет с экрана
+	Choose Color…	Выбрать цвет…
+	Color Models	Цветовые модели
+	Swatch library	Библиотека образцов
+	Standard colors	Стандартные цвета
+	Shades of gray	Оттенки серого
+	Missing Profile	Нет профиля
+	Assign profile:	Назначить профиль:
+	Screen capture is not available here.	Снимок экрана здесь недоступен.
+	Color book color	Цвет из каталога
+	Theme Colors	Цвета темы
+	Standard Colors	Стандартные цвета
+	More Colors…	Другие цвета…
+	Saturation and brightness	Насыщенность и яркость
+	Choose a Folder	Выберите папку
+	Choose	Выбрать
+	Folder path	Путь к папке
+	Files and folders	Файлы и папки
+	File type	Тип файла
+	Reading the folder…	Чтение папки…
+	No items to show.	Нет объектов.
+	The file was not found.	Файл не найден.
+	Optical size	Оптический размер
+	Edit text to insert glyphs	Чтобы вставлять глифы, начните правку текста
+	Alternates for Selection	Варианты для выделенного
+	Latin	Латиница
+	Letterlike Symbols	Буквоподобные символы
+	Superscripts and Subscripts	Надстрочные и подстрочные
+	Missing Fonts	Нет шрифтов
+	Replace With	Заменить на
+	Default font	Шрифт по умолчанию
+	Replace Fonts	Заменить шрифты
+	Don't Replace	Не заменять
+	Document Fonts	Шрифты документа
+	Installed	Установлен
+	Sans serif	Без засечек
+	Handwriting	Рукописный
+	Search fonts by name	Найти шрифт по имени
+	Search installed fonts	Найти установленный шрифт
+	Filters	Фильтры
+	System fonts	Системные шрифты
+	All categories	Все категории
+	Any language	Любой язык
+	Any script	Любая письменность
+	All fonts	Все шрифты
+	Not installed	Не установлен
+	Clear filters	Сбросить фильтры
+	Sentence	Предложение
+	Alphabet	Алфавит
+	Numerals	Цифры
+	Sample text	Образец текста
+	Families	Семейства
+	No fonts match	Подходящих шрифтов нет
+	Try another name, or fewer filters.	Попробуйте другое имя или меньше фильтров.
+	Clear search and filters	Сбросить поиск и фильтры
+	Try another name.	Попробуйте другое имя.
+	Designer	Автор
+	Licence	Лицензия
+	No styles	Нет начертаний
+	Search and select fonts	Поиск и выбор шрифтов
+	Collapse Class and Tag List	Свернуть список классов
+	Recently Used Fonts	Недавние шрифты
+	All Fonts	Все шрифты
+	Show favorite fonts	Показать избранные шрифты
+	Show similar fonts	Показать похожие шрифты
+	Show variable fonts	Показать вариативные шрифты
+	Filter by class	Фильтр по классу
+	Variable fonts	Вариативные шрифты
+	Similar fonts	Похожие шрифты
+	No matches found.	Ничего не найдено.
+	Font information is loading.	Сведения о шрифтах загружаются.
+	The font list is ready.	Список шрифтов готов.
+	Show styles	Показать начертания
+	Hide styles	Скрыть начертания
+	Variable	Вариативный
+	All Scripts	Все письменности
+	East Asian	Восточноазиатские
+	Any Kind	Любой
+	Font Technology	Технология шрифта
+	Sample Text	Образец текста
+	Heavy	Жирный
+	Narrow	Узкий
+	Wide	Широкий
+	Case	Регистр
+	Caps Only	Только прописные
+	Figures	Цифры
+	Clear Similar Fonts	Убрать похожие шрифты
+	Main menu	Главное меню
+	Report a Bug…	Сообщить об ошибке…
+	File view	Раздел «Файл»
+	File navigation	Навигация раздела «Файл»
+	Previous row	Предыдущий ряд
+	Next row	Следующий ряд
+	Scroll ribbon left	Прокрутить ленту влево
+	Scroll ribbon right	Прокрутить ленту вправо
+	Ribbon menu	Меню ленты
+	Reset All…	Сбросить всё…
+	Restore every default shortcut in this set?	Восстановить все сочетания этого набора?
+	Search:	Поиск:
+	Search by key	Искать по клавише
+	All Commands	Все команды
+	Fixed Keys	Постоянные клавиши
+	With Shortcut	С сочетанием
+	Changed	Изменённые
+	Conflicts	Конфликты
+	Hold Shortcuts	Сочетания с удержанием
+	Hold delay (seconds):	Задержка удержания (с):
+	Hold	Удержание
+	Commands	Команды
+	Select a command to see and change its shortcuts	Выберите команду, чтобы увидеть и изменить её сочетания
+	Current shortcuts:	Текущие сочетания:
+	New shortcut:	Новое сочетание:
+	press keys	нажмите клавиши
+	Context:	Контекст:
+	Currently assigned to:	Сейчас назначено:
+	Not assigned	Не назначено
+	Categories:	Категории:
+	Click a key to see its shortcuts	Щёлкните клавишу, чтобы увидеть её сочетания
+	Assign to Selected	Назначить выбранной
+	Select a command first	Сначала выберите команду
+	Nothing uses this key	Эта клавиша не используется
+	Take It	Забрать
+	Keep Both	Оставить обе
+	Go to Conflict	Перейти к конфликту
+	Accept	Принять
+	(modified)	(изменён)
+	Revert Set	Вернуть набор
+	Based on:	На основе:
+	Current shortcuts	Текущие сочетания
+	The name is empty, too long or has control characters	Имя пустое, слишком длинное или содержит управляющие символы
+	A set with this name exists	Набор с таким именем уже есть
+	Built-in sets cannot be changed	Встроенные наборы менять нельзя
+	The file is too large	Файл слишком большой
+	Set name:	Имя набора:
+	Cancel Import	Отменить импорт
+	Choose a command…	Выберите команду…
+	Not changed	Без изменений
+	Start	Начать
+	Include	Включить
+	Keys	Клавиши
+	Record a key	Записать клавишу
+	No modifier	Без модификатора
+	Sync with System	Как в системе
+	Next Mode	Следующий режим
+	Print Settings	Параметры печати
+	Sections	Разделы
+	Print Preset	Набор печати
+	[Custom]	[Свой]
+	Preset name	Имя набора
+	Save Preset	Сохранить набор
+	Print settings	Параметры печати
+	Select a printer	Выберите принтер
+	Printer default	По умолчанию принтера
+	Two-sided	Двусторонняя
+	One-sided	Односторонняя
+	Long edge	Длинный край
+	Short edge	Короткий край
+	Print in grayscale	Печатать в оттенках серого
+	Setup…	Настройка…
+	Properties…	Свойства…
+	(default)	(по умолчанию)
+	Finding printers…	Поиск принтеров…
+	Search printers	Найти принтер
+	No printers match.	Подходящих принтеров нет.
+	Crop frame	Рамка кадрирования
+	Whole frame	Вся рамка
+	Horizontal ruler	Горизонтальная линейка
+	Vertical ruler	Вертикальная линейка
+	Ruler origin	Начало линеек
+	Ruler units	Единицы линеек
+	Reset Zero Point	Сбросить начало координат
+	Horizontal scroll bar	Горизонтальная полоса прокрутки
+	Vertical scroll bar	Вертикальная полоса прокрутки
+	Scroll left	Прокрутить влево
+	Scroll right	Прокрутить вправо
+	Scroll up	Прокрутить вверх
+	Scroll down	Прокрутить вниз
+	Zoom direction	Направление масштаба
+	Zoom All Windows	Масштаб во всех окнах
+	Zoom all open document windows when using the Zoom Tool	Менять масштаб во всех окнах инструментом «Масштаб»
+	Click and drag left to zoom out or right to zoom in continuously.	Перетаскивайте влево, чтобы уменьшать, и вправо, чтобы увеличивать.
+	Scroll all open document windows when using the hand tool	Прокручивать все окна инструментом «Рука»
+	Rotation Angle	Угол поворота
+	Document preview	Просмотр документа
+	Vertical guide	Вертикальная направляющая
+	Horizontal guide	Горизонтальная направляющая
+	Centre	По центру
+	The file is missing	Файла нет
+	The picture could not be read	Не удалось прочитать картинку
+	The picture could not be made	Не удалось создать картинку
+	Still rendering…	Идёт отрисовка…
+	Seconds	Секунды
+	Frames	Кадры
+	Frames/Second	Кадр/с
+	Decibels	Децибелы
+	Centimetres	Сантиметры
+	Millimetres	Миллиметры
+	Pixels/Centimetre	Пикс/см
+	Minutes	Минуты
+	Lines/Centimetre	Линий/см
+	Feet	Футы
+	Feet & Inches	Футы и дюймы
+	Yards	Ярды
+	Metres	Метры
+	Letters	Буквы
+	Hyphens	Дефисы
+	Per Inch	На дюйм
+	Milliseconds	Миллисекунды
+	Reset to default	Сбросить
+	Recording	Запись
+	Click to sort.	Щёлкните, чтобы отсортировать.
+	Drag to move the column.	Перетащите, чтобы переместить столбец.
+	Drag its edge to resize it.	Перетащите край, чтобы изменить ширину.
+	Column divider	Граница столбца
+	English	Английский
+	Damaged file	Файл повреждён
+	Open Anyway	Всё равно открыть
+	File changed	Файл изменился
+	Replace it with this document, or cancel and use Save As to keep both.	Замените его этим документом или отмените и сохраните через «Сохранить как», чтобы остались оба.
+	Replace file	Заменить файл
+	Delete mask	Удалить маску
+	Apply the mask to the layer before removing it?	Применить маску к слою перед удалением?
+	Recover Unsaved Work	Восстановить несохранённую работу
+	Password-protected	Защищён паролем
+	Not Now	Не сейчас
+	Continue in Background	Продолжить в фоне
+	Updating preview	Обновление просмотра
+	Preview unavailable	Просмотр недоступен
+	Undock Panel	Открепить панель
+	Undock Panel Group	Открепить группу панелей
+	Close Panel Group	Закрыть группу панелей
+	Collapse column to icons	Свернуть столбец в значки
+	Expand column	Развернуть столбец
+	Show in two columns	В два столбца
+	Show in one column	В один столбец
+	Move panel window	Переместить окно панели
+	Close panel window	Закрыть окно панели
+	Panel Menu	Меню панели
+	Choose a workspace	Выбрать рабочую среду
+	Pane options	Параметры области
+	Search Tools	Поиск инструментов
+	All Tools	Все инструменты
+	Drag tools to or from the toolbar.	Перетаскивайте инструменты на панель и с неё.
+	On toolbar	На панели
+	Tear Off Group	Открепить группу
+	Drawer Menu	Меню ящика
+	More actions	Другие действия
+	Float	Сделать плавающей
+	A built-in workspace has this name.	Так называется встроенная рабочая среда.
+	A saved workspace has this name. OK replaces it.	Рабочая среда с таким именем уже есть. «ОК» заменит её.
+	Panel locations are always saved in the workspace.	Расположение панелей сохраняется всегда.
+	The current workspace can't be deleted.	Текущую рабочую среду удалить нельзя.
+	Edit Workspaces	Изменить рабочие среды
+	Restore Original	Вернуть исходную
+	Licenses	Лицензии
+	License	Лицензия
+	What went wrong?	Что пошло не так?
+	Issue type	Вид ошибки
+	Include system details	Приложить сведения о системе
+	About system details	О сведениях о системе
+	Send Report	Отправить
+	Sending report…	Отправляю…
+	Report sent. Thank you!	Отправлено. Спасибо!
+	Couldn't send the report. Try again.	Не удалось отправить. Повторите.
+	Template	Шаблон
+	Choose File…	Выбрать файл…
+	Alt-click to edit the template	Alt-щелчок — изменить шаблон
+	Constrain Proportions	Сохранить пропорции
+	Bits/Pixel	Бит/пиксел
+	Scale must be within 1–7500 percent	Масштаб — от 1 до 7500 %
+	The size could not be met exactly as typed and was rounded or limited. For an exact size, use Canvas Size or scale the layer.	Точный размер не получился: он округлён или ограничен. Для точного размера используйте «Размер холста» или масштаб слоя.
+	Export size must be within 1–300,000 pixels	Размер экспорта — от 1 до 300 000 пикселов
+	Scale All	Несколько размеров
+	Add a size	Добавить размер
+	Suffix	Суффикс
+	Exporting several sizes at once needs a folder, which this build can't write to; export one size at a time	Для экспорта нескольких размеров нужна папка, а здесь она недоступна; экспортируйте размеры по одному
+	Export Preset	Набор экспорта
+	Choose a folder to load	Выберите папку для загрузки
+	Color Picker (Guides)	Палитра цветов (направляющие)
+	The columns or rows, their size and gutter must fit inside the margins.	Столбцы или строки, их размер и промежутки должны помещаться внутри полей.
+	The margins must leave space inside the target.	Внутри полей должно остаться место.
+	Turn on Columns, Rows or Margin.	Включите столбцы, строки или поля.
+	The layout would make too many guides.	Получится слишком много направляющих.
+	Select an artboard or a layer inside one.	Выберите монтажную область или слой в ней.
+	Navigator Panel Options	Параметры панели «Навигатор»
+	Color Picker (Proxy Color)	Палитра цветов (цвет рамки)
+	Preset Categories	Разделы наборов
+	Blank Document Presets	Наборы пустых документов
+	Saved Presets	Сохранённые наборы
+	Document Name	Имя документа
+	Width Unit	Единицы ширины
+	Height Unit	Единицы высоты
+	Don't Color Manage	Без управления цветом
+	Advanced Options	Дополнительные параметры
+	At most 256 document presets can be saved	Можно сохранить не больше 256 наборов
+	1 bit	1 бит
+	Square Pixels	Квадратные пикселы
+	Preset Details	Сведения о наборе
+	Default Size	Размер по умолчанию
+	Password required	Нужен пароль
+	Permissions password	Пароль разрешений
+	Set Password	Задать пароль
+	Type Password	Введите пароль
+	Re-type Password	Повторите пароль
+	Show password	Показать пароль
+	Hide password	Скрыть пароль
+	Password strength	Надёжность пароля
+	Weak	Слабый
+	That password is not correct.	Пароль неверный.
+	Leave both fields empty to remove the password.	Оставьте оба поля пустыми, чтобы убрать пароль.
+	Differences from the preset	Отличия от набора
+	Save PDF	Сохранить PDF
+	New PDF Preset	Новый набор PDF
+	Marks and Bleeds	Метки и выпуск за обрез
+	Preserve editing capabilities	Сохранить возможность редактирования
+	Embed page thumbnails	Встроить миниатюры страниц
+	Optimize for fast web view	Оптимизировать для быстрого просмотра в Интернете
+	View PDF after saving	Открыть PDF после сохранения
+	Create PDF layers from layers and sublayers	Создать слои PDF из слоёв и подслоёв
+	Include non-printing layers	Включая непечатаемые слои
+	Color images	Цветные изображения
+	Grayscale images	Изображения в оттенках серого
+	Monochrome images	Монохромные изображения
+	Downsampling	Понижение разрешения
+	to	до
+	above	если выше
+	Compress text and line art	Сжимать текст и штриховую графику
+	Marks	Метки
+	All printer's marks	Все метки печати
+	Trim marks	Метки обреза
+	Registration marks	Метки совмещения
+	Color bars	Цветовые шкалы
+	Page information	Сведения о странице
+	Printer mark type	Тип меток
+	Trim mark weight	Толщина меток обреза
+	Bleeds	Выпуск за обрез
+	Use document bleed settings	Использовать выпуск за обрез из документа
+	Color conversion	Преобразование цветов
+	Document profile	Профиль документа
+	Profile inclusion	Включение профилей
+	Save Summary…	Сохранить сводку…
+	Output Intent	Метод вывода
+	Output intent profile	Профиль метода вывода
+	Output condition	Условие вывода
+	Condition identifier	Идентификатор условия
+	Registry name	Имя реестра
+	Mark as trapped	Отметить как треппированный
+	Subset fonts below	Внедрять подмножество, если использовано меньше
+	of characters used	символов
+	Convert text to outlines	Преобразовать текст в кривые
+	Overprint and Transparency Flattener	Наложение и сведение прозрачности
+	Flattener preset	Набор сведения
+	Medium Resolution	Среднее разрешение
+	Low Resolution	Низкое разрешение
+	Document open password	Пароль для открытия
+	Require a password to open the document	Требовать пароль для открытия документа
+	Open password	Пароль открытия
+	Permissions	Разрешения
+	Restrict printing, editing and other tasks	Ограничить печать, правку и другие действия
+	Printing allowed	Разрешена печать
+	Changes allowed	Разрешены изменения
+	Enable copying of text, images and other content	Разрешить копирование текста, изображений и другого содержимого
+	Enable text access for screen readers	Разрешить доступ программам чтения с экрана
+	Enable plaintext metadata	Метаданные открытым текстом
+	Encryption	Шифрование
+	None.	Нет.
+	High Quality Print	Высококачественная печать
+	Press Quality	Типографское качество
+	Smallest File Size	Минимальный размер файла
+	No downsampling	Без понижения разрешения
+	Subsample	Прореживание
+	No conversion	Без преобразования
+	Convert to destination	Преобразовать в профиль назначения
+	Convert to destination (preserve numbers)	Преобразовать в профиль назначения (сохранить номера)
+	Don't include profiles	Не включать профили
+	Include all profiles	Включить все профили
+	Include destination profile	Включить профиль назначения
+	Include tagged source profiles	Включить профили источников
+	Low resolution (150 ppi)	Низкое разрешение (150 ppi)
+	Inserting, deleting and rotating pages	Вставка, удаление и поворот страниц
+	Filling in form fields and signing	Заполнение форм и подписание
+	Commenting, filling in form fields and signing	Комментарии, заполнение форм и подписание
+	Any except extracting pages	Любые, кроме извлечения страниц
+	The open and permissions passwords must differ	Пароли открытия и разрешений должны различаться
+	Rendering preview	Идёт отрисовка просмотра
+	No pages	Нет страниц
+	No sheets	Нет листов
+	Reset Panel	Сбросить панель
+	Success	Готово
+	Note	Примечание
+	Save Color Table…	Сохранить таблицу цветов…
+	Load Color Table…	Загрузить таблицу цветов…
+	[Unnamed]	[Без имени]
+	2-Up	2 варианта
+	4-Up	4 варианта
+	New Preset	Новый набор
+	Black-White	Чёрно-белая
+	Transparency Dither	Дизеринг прозрачности
+	No Transparency Dither	Без дизеринга прозрачности
+	Transparency Amount	Степень прозрачности
+	Lossy	Потери
+	Matte color	Цвет каймы
+	Unit	Единица
+	Anti-aliasing	Сглаживание
+	Art Optimized	Для графики
+	Type Optimized	Для текста
+	Clip to Artboard	Обрезать по монтажной области
+	HTML and Images	HTML и изображения
+	Preview in Browser	Просмотр в браузере
+	Selected Slices	Выбранные фрагменты
+	Shift to Web Palette	Перевести в веб-палитру
+	Unshift Colors	Вернуть цвета
+	Lock Colors	Закрепить цвета
+	Map Colors to Transparent	Сделать цвета прозрачными
+	Delete Color	Удалить цвет
+	Color Table Menu	Меню таблицы цветов
+	Order: Unsorted	Порядок: без сортировки
+	Order: Hue	Порядок: по тону
+	Order: Luminance	Порядок: по яркости
+	Order: Popularity	Порядок: по частоте
+	Optimize to File Size…	Оптимизировать под размер файла…
+	Desired File Size (K)	Желаемый размер файла (К)
+	Start With	Начать с
+	Current Settings	Текущие настройки
+	Auto Select GIF/JPEG	Автовыбор GIF/JPEG
+	Each Slice	Каждый фрагмент
+	Current Slice	Текущий фрагмент
+	Width unit	Единица ширины
+	Height unit	Единица высоты
+	Resolution unit	Единица разрешения
+	Resample method	Способ ресамплинга
+	Image Size options	Параметры размера изображения
+	Scale Styles	Масштабировать стили
+	Anchor	Расположение
+	Canvas extension color	Цвет расширения холста
+	Turn on Resample to change the number of pixels.	Чтобы изменить число пикселов, включите «Ресамплинг».
+	Watermark text	Текст водяного знака
+	Inset X	Отступ X
+	Inset Y	Отступ Y
+	No file picker is available here.	Окно выбора файлов здесь недоступно.
+	No history	История пуста
+	Delete Current State	Удалить текущее состояние
+	Create New Snapshot	Создать снимок
+	Create New Document from Current State	Создать документ из текущего состояния
+	History Brush Source	Источник архивной кисти
+	Set {row} as History Brush Source	Сделать «{row}» источником архивной кисти
+	Skip Tour	Пропустить
+	Search settings	Найти настройку
+	Clear search	Очистить поиск
+	Prev	Назад
+	Grid View	Сетка
+	Thumbnail size	Размер миниатюр
+	Preset actions	Действия с набором
+	Preset menu	Меню набора
+	No presets	Наборов нет
+	No presets match	Подходящих наборов нет
+	the file was not found	файл не найден
+	access was denied	доступ запрещён
+	this is not available here	здесь это недоступно
+	the file system reported an error	ошибка файловой системы
+	Mixed	Разные
+	A preset with this name already exists.	Набор с таким именем уже есть.
+	This name can't be used.	Это имя использовать нельзя.
+	Manage presets	Управление наборами
+	Save as New Preset…	Сохранить как новый набор…
+	Document Tabs	Вкладки документов
+	Files you open show here.	Здесь появятся открытые файлы.
+	Last Opened	Последнее открытие
+	Created	Создан
+	Pinned Folders	Закреплённые папки
+	Pin the folders you open often.	Закрепите папки, которые часто открываете.
+	Looking for files…	Поиск файлов…
+	Folder unavailable	Папка недоступна
+	No files	Файлов нет
+	Show more	Показать больше
+	Show less	Показать меньше
+	Unpin	Открепить
+	Pin Folder…	Закрепить папку…
+	Recent file	Недавний файл
+	Pinned folder	Закреплённая папка
+	Title Bar	Строка заголовка
+	Show the whole path	Показывать путь целиком
+	Unrated	Без оценки
+	Empty	Пусто
+	No errors	Ошибок нет
+	No events.	Событий нет.
+	All Events	Все события
+	Warnings and Errors	Предупреждения и ошибки
+	Errors Only	Только ошибки
+	Undo History	История отмены
+	Clipped to the layer below	Обтравлен по нижнему слою
+	Visibility {row}	Видимость: {row}
+	Lock {row}	Закрепить: {row}
+	Expand {row}	Развернуть: {row}
+	Collapse {row}	Свернуть: {row}
+	Expand (Alt-click: all groups)	Развернуть (с Alt — все группы)
+	Collapse (Alt-click: all groups)	Свернуть (с Alt — все группы)
+	More ({row})	Ещё ({row})
+	remove, delete, erase, clear	удалить, стереть, очистить, remove, delete, erase, clear
+	background, bg	фон, background, bg
+	image, picture, photo, img, bitmap	изображение, картинка, фото, image, picture, photo
+	text, type	текст, надпись, text, type
+	reflect, flip	отразить, зеркально, reflect, flip
+	unite, combine	объединить, соединить, unite, combine
+	trace, vectorize	трассировка, векторизация, trace, vectorize
+	color, colour	цвет, color, colour
+	grayscale, greyscale	оттенки серого, чёрно-белое, grayscale, greyscale
+	center, centre	центр, середина, center, centre
+	duplicate, clone	дублировать, копия, duplicate, clone
+	zoom, magnify	масштаб, увеличить, zoom, magnify
+	rotate, turn, spin	повернуть, вращать, rotate, turn, spin
+	scale, resize	размер, масштабировать, scale, resize
+	opacity, transparency	непрозрачность, прозрачность, opacity, transparency
+	font, typeface	шрифт, гарнитура, font, typeface
+	preferences, settings, prefs	настройки, установки, параметры, preferences, settings
+	artboard, canvas	монтажная область, холст, artboard, canvas
+	swatch, palette	образец, палитра, swatch, palette
+	eyedropper, dropper	пипетка, eyedropper, dropper
+	Menu	Меню
+	Menu bar	Строка меню
+	Move Panel To	Переместить панель в
+	Auto-Collapse Iconic Panels	Сворачивать развёрнутые значки автоматически
+	Collapse to Icons	Свернуть в значки
+	Expand Panels	Развернуть панели
+	Maximize Frame	Развернуть кадр
+	The app	Программа
+	Some preferences were reset	Некоторые настройки сброшены
+	No matches	Совпадений нет
+	Pick a date	Выберите дату
+	Year	Год
+	Month	Месяц
+	Day	День
+	Today	Сегодня
+	Search icons	Найти значок
+	No icons match your search.	Подходящих значков нет.
+	Top left	Сверху слева
+	Top right	Сверху справа
+	Bottom left	Снизу слева
+	Bottom right	Снизу справа
+	Reset Columns	Сбросить столбцы
+	Filter fields	Фильтр полей
+	No metadata found	Метаданных нет
+	No fields match	Подходящих полей нет
+	Show {row}	Показать: {row}
+	More tabs	Другие вкладки
+	Alt text	Замещающий текст
+	Mark as decorative	Отметить как декоративное
+	Several descriptions	Несколько описаний
+	Make all settings the same	Сделать все настройки одинаковыми
+	Slider	Ползунок
+	Preview failed	Просмотр не удался
+	Smaller Thumbnails	Миниатюры меньше
+	Larger Thumbnails	Миниатюры крупнее

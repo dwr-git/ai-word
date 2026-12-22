@@ -18,6 +18,7 @@ craft-i18n.rev); его копия передаётся переменной CRA
 """
 import os
 import pathlib
+import shutil
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -72,6 +73,55 @@ for path, old in [
     ('lib.rs', 'AppInfo { id: "wordcraft", name: "WordCraft",'),
 ]:
     edit(U + path, old, old.replace('"WordCraft"', f'"{NAME}"'), f'название: {path}')
+
+# 4. Список шрифтов. В браузере нет фоновых потоков, и каталог, из которого строится поле «Шрифт», никогда не считался
+# прочитанным: поле навсегда оставалось «Загрузка шрифтов…» и было выключено. Читаем каталог сразу и кладём в него
+# шрифты, которые есть у редактора (свои, переданные страницей, загруженные с компьютера).
+edit(U + 'widgets/font_box.rs', '        Arc::clone(Catalog::global())\n    }\n',
+     '        #[cfg(target_arch = "wasm32")]\n        sync_web_catalog();\n        Arc::clone(Catalog::global())\n    }\n', 'список шрифтов в браузере')
+edit(U + 'widgets/font_box.rs', 'impl WordApp {\n    /// The font catalog every font box lists',
+     '''/// The browser has no threads to scan on and no font folders: mark the catalog read, and list the faces the app's own
+/// font database holds, again whenever that database changes.
+#[cfg(target_arch = "wasm32")]
+fn sync_web_catalog() {
+    use craft::font_manager::Source;
+    use craft::font_manager::craft_font_catalog::Limits;
+    static SEEN: Mutex<Option<u64>> = Mutex::new(None);
+    let db = wordcraft_fonts::FontDb::global();
+    let catalog = Catalog::global();
+    if !catalog.is_ready() {
+        let _ = catalog.rescan();
+    }
+    let now = db.generation();
+    let mut seen = SEEN.lock().unwrap_or_else(PoisonError::into_inner);
+    if *seen == Some(now) {
+        return;
+    }
+    *seen = Some(now);
+    let key = |family: &str, style: &str| (family.to_lowercase(), style.to_lowercase());
+    let known: std::collections::HashSet<_> = catalog.faces().iter().map(|f| key(&f.family, &f.style)).collect();
+    let mut files = std::collections::HashSet::new();
+    for family in db.families() {
+        for style in db.styles(&family) {
+            let face = db.face(&family, &style);
+            if known.contains(&key(&face.family, &face.style)) || !files.insert(face.data().as_ptr() as usize) {
+                continue;
+            }
+            if let Err(e) = catalog.add_bytes(face.data().to_vec(), Source::Bundled, &Limits::default()) {
+                log::warn!("font list: {family} {style}: {e}");
+            }
+        }
+    }
+}
+
+impl WordApp {
+    /// The font catalog every font box lists''', 'шрифты редактора — в списке')
+
+# 5. Мост страницы: шрифты организации, двойники шрифтов Microsoft и русский словарь (studio/bridge/studio_bridge.rs).
+W = 'apps/wordcraft-web/src/'
+shutil.copyfile(ROOT / 'studio/bridge/studio_bridge.rs', ROOT / W / 'studio_bridge.rs')
+edit(W + 'main.rs', '#[cfg(target_arch = "wasm32")]\nmod web;', '#[cfg(target_arch = "wasm32")]\nmod studio_bridge;\n#[cfg(target_arch = "wasm32")]\nmod web;', 'мост страницы')
+edit(W + 'web.rs', '                    font_store::load_all(ctx.clone());\n', '                    font_store::load_all(ctx.clone());\n                    crate::studio_bridge::install(ctx.clone());\n', 'мост страницы включён')
 
 # 6. Переводы: название программы и наши строки, которых нет в общем каталоге.
 i18n = os.environ.get('CRAFT_I18N_DIR', '')
