@@ -1342,7 +1342,8 @@
       quietNext = false;
       saveAsNext = false;
       const bytes = detail.bytes;
-      const path = String(detail.path || '');
+      // Путь у документа в браузере пустой: его узнаём по имени (file.rename ставит имя файла на сервере).
+      const path = String(detail.path || detail.name || '');
       let name = server && (path === server || stem(path) === stem(server)) && !asked ? server : null;
       let overwrite = !!name;
       try {
