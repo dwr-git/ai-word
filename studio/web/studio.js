@@ -97,6 +97,38 @@
       return PC.call('engine.execute', { command: id, params: p });
     },
   };
+  // Буфер обмена с оформлением: копия уходит в Word, Excel и почту как текст и как HTML; кнопка «Вставить» читает буфер.
+  let lastPaste = 0;
+  window.addEventListener('paste', () => { lastPaste = Date.now(); }, true);
+  window.__aiwordCopy = (text, html) => {
+    if (!window.isSecureContext || !navigator.clipboard || !navigator.clipboard.write || !window.ClipboardItem) return false;
+    const parts = { 'text/html': new Blob([html], { type: 'text/html' }) };
+    if (text) parts['text/plain'] = new Blob([text], { type: 'text/plain' });
+    navigator.clipboard.write([new window.ClipboardItem(parts)]).catch(() => { if (text) navigator.clipboard.writeText(text).catch(() => {}); });
+    return true;
+  };
+  window.__aiwordPaste = async (id) => {
+    const asked = Date.now();
+    await new Promise((r) => setTimeout(r, 250));
+    if (lastPaste > asked - 400) return; // это было Ctrl+V: вставит само событие
+    const p = {};
+    try {
+      for (const item of await navigator.clipboard.read()) {
+        for (const [type, key] of [['text/plain', 'text'], ['text/html', 'html']]) {
+          if (!p[key] && item.types.includes(type)) p[key] = await (await item.getType(type)).text();
+        }
+        const pic = !p.text && item.types.find((t) => t.startsWith('image/'));
+        if (pic) {
+          const bytes = new Uint8Array(await (await item.getType(pic)).arrayBuffer());
+          let bin = ''; for (let i = 0; i < bytes.length; i += 32768) bin += String.fromCharCode(...bytes.subarray(i, i + 32768));
+          await PC.exec('insert.picture', { data: btoa(bin) });
+          return;
+        }
+      }
+    } catch { /* браузер не дал прочитать буфер */ }
+    try { await PC.exec(id, p.text || p.html ? p : { privateClipboard: true }); } catch { toast('Браузер не дал прочитать буфер обмена. Нажмите Ctrl+V.', true); }
+  };
+
   // Для своих скриптов и отладки из консоли: await aiwordStudio.exec('text.insert', {text: '…'})
   window.aiwordStudio = { call: PC.call, exec: PC.exec };
 
@@ -1933,13 +1965,6 @@
     watchTheme();
     Gallery.start();
     fonts.then((f) => { if (f.length) console.info('AI Текст: шрифты', f.join(', ')); });
-    // Новые документы — на русском: иначе орфография проверяется по английскому словарю.
-    if (!store.get('langRu', false)) {
-      try {
-        const d = await PC.call('document.inspect', { text: false });
-        if (!d || !d.dirty) { await PC.exec('review.language', { lang: 'ru-RU', default: true }); store.set('langRu', true); }
-      } catch { /* нет документа — в следующий раз */ }
-    }
   }
 
   // >>> feedback-kit 2 >>> (общий для всех программ: правится в ai-word/studio/build/feedback-kit, ставится apply.py)

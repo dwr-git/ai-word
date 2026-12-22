@@ -8,6 +8,14 @@
 
 use wasm_bindgen::{JsCast as _, JsValue, closure::Closure};
 
+/// Hands a copy with formatting to the page (`window.__aiwordCopy(text, html)`); false when it can't take it.
+pub fn copy_rich(text: &str, html: &str) -> bool {
+    let Some(window) = web_sys::window() else { return false };
+    let Ok(f) = js_sys::Reflect::get(&window, &JsValue::from_str("__aiwordCopy")) else { return false };
+    let Some(f) = f.dyn_ref::<js_sys::Function>() else { return false };
+    f.call2(&JsValue::NULL, &JsValue::from_str(text), &JsValue::from_str(html)).is_ok_and(|r| r.is_truthy())
+}
+
 /// The largest font file taken from the page.
 const MAX_FONT_BYTES: u32 = 64 << 20;
 
@@ -43,6 +51,15 @@ pub fn install(ctx: egui::Context) {
                 log::warn!("dictionary {lang}: {e}");
                 false
             }
+        }
+    });
+    // The ribbon's and the menu's Paste: the page reads the clipboard and runs the command with what it finds.
+    wordcraft_ui_egui::system_clipboard::page::on_ask(|id: &str| {
+        let Some(window) = web_sys::window() else { return };
+        if let Ok(f) = js_sys::Reflect::get(&window, &JsValue::from_str("__aiwordPaste"))
+            && let Some(f) = f.dyn_ref::<js_sys::Function>()
+        {
+            let _ = f.call1(&JsValue::NULL, &JsValue::from_str(id));
         }
     });
     let api = js_sys::Object::new();

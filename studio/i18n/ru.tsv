@@ -871,3 +871,413 @@
 	Preview failed	Просмотр не удался
 	Smaller Thumbnails	Миниатюры меньше
 	Larger Thumbnails	Миниатюры крупнее
+	Accessibility findings	Замечания по доступности
+	Agents can't open or save files: there is no agent folder. Choose one below.	Агенты не могут открывать и сохранять файлы: папка не выбрана. Выберите её ниже.
+	Agents can't open or save files: {error}	Агенты не могут открывать и сохранять файлы: {error}
+	Only you can change these settings: a click or key an automation client sends doesn't count.	Эти настройки можете менять только вы, вручную.
+	Let AI agents use this window	Разрешить ИИ-агентам управлять этим окном
+	Link Text Box	Связать надпись
+	Add/Edit Citation	Добавить или изменить ссылку
+	Add Note	Добавить заметку
+	Add/Edit Bibliography	Добавить или изменить список литературы
+	Document Preferences	Параметры документа
+	Unlink Citations	Отвязать ссылки
+	Collapse the Ribbon	Свернуть ленту
+	Reset Interface Size	Сбросить размер интерфейса
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Сохранено. Markdown записан заново, поэтому его исходная разметка не сохранилась.
+	Error! Bookmark not defined.	Ошибка! Закладка не определена.
+	Error! Reference source not found.	Ошибка! Источник ссылки не найден.
+	Continue Insert Object…	Продолжить вставку объекта…
+	Personal templates	Личные шаблоны
+	Recover documents	Восстановление документов
+	Restore opens an unsaved copy. Your original file stays unchanged.	Откроется несохранённая копия. Исходный файл не изменится.
+	Recovery is disabled while this document has a password.	Документ защищён паролем, копии для восстановления не создаются.
+	Local recovery is unavailable or still loading.	Восстановление недоступно или ещё загружается.
+	No recovery copies.	Копий для восстановления нет.
+	Discard…	Удалить…
+	Continue without restoring	Продолжить без восстановления
+	Reclaim temporary save backups	Освободить место от временных копий
+	Advanced Properties…	Дополнительные свойства…
+	Open Embedded File With…	Открыть вложенный файл с помощью…
+	Save Embedded File As…	Сохранить вложенный файл как…
+	Reading metrics	Подсчёт страниц
+	Comment edits paused. Reopen the comment with the draft.	Правка примечания приостановлена. Откройте примечание с черновиком снова.
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Не удалось прочитать словарь ({language}), орфография не проверяется. Файл: {file}. Причина: {reason}
+	Highlight Colors	Цвета выделения
+	Report a problem	Сообщить об ошибке
+	Contextual Tabs	Контекстные вкладки
+	Update automatically	Обновлять автоматически
+	Comments from the document properties	Примечания из свойств документа
+	Keywords from the document properties	Ключевые слова из свойств документа
+	Who last saved the document	Кто последним сохранил документ
+	How many characters the document holds	Сколько знаков в документе
+	How many times the document has been saved	Сколько раз документ сохраняли
+	Subject from the document properties	Тема из свойств документа
+	One, Two, Three, …	Один, два, три…
+	First, Second, Third, …	Первый, второй, третий…
+	First capital	Первая прописная
+	Title case	Каждое Слово С Прописной
+	Uppercase	ПРОПИСНЫЕ
+	Lowercase	строчные
+	Ordinal	Порядковое
+	Merge fields:	Поля слияния:
+	Latin-1 Supplement	Латиница-1, дополнение
+	Latin Extended-A	Расширенная латиница A
+	Latin Extended-B	Расширенная латиница B
+	IPA Extensions	Фонетические знаки
+	Spacing Modifier Letters	Модификаторы букв
+	Combining Diacritical Marks	Диакритические знаки
+	Greek and Coptic	Греческий и коптский
+	Cyrillic	Кириллица
+	Devanagari	Деванагари
+	Dingbats	Декоративные знаки
+	Hiragana	Хирагана
+	Katakana	Катакана
+	Specials	Специальные знаки
+	Hangul Jamo	Хангыль чамо
+	Phonetic Extensions	Фонетические расширения
+	Latin Extended Additional	Дополнительная латиница
+	Greek Extended	Расширенный греческий
+	General Punctuation	Знаки пунктуации
+	Currency Symbols	Знаки валют
+	Number Forms	Числовые формы
+	Mathematical Operators	Математические знаки
+	Miscellaneous Technical	Технические знаки
+	Enclosed Alphanumerics	Буквы и цифры в кружках
+	Box Drawing	Знаки рамок
+	Block Elements	Блоки
+	Geometric Shapes	Геометрические фигуры
+	Miscellaneous Symbols	Разные символы
+	Supplemental Arrows	Дополнительные стрелки
+	Braille Patterns	Шрифт Брайля
+	Supplemental Mathematical Operators	Дополнительные математические знаки
+	CJK Symbols and Punctuation	Знаки и пунктуация CJK
+	CJK Unified Ideographs	Иероглифы CJK
+	Hangul Syllables	Слоги хангыля
+	Private Use Area	Область частного использования
+	Alphabetic Presentation Forms	Алфавитные формы представления
+	Halfwidth and Fullwidth Forms	Полуширинные и полноширинные формы
+	Mathematical Alphanumeric Symbols	Математические буквы и цифры
+	Emoji and Pictographs	Эмодзи и пиктограммы
+	Symbol pages	Страницы символов
+	Page number	Номер страницы
+	Above/below	Выше/ниже
+	Bookmark text	Текст закладки
+	Entire caption	Название целиком
+	Only label and number	Только подпись и номер
+	Borders:	Границы:
+	Table style preview	Образец стиля таблицы
+	Pick a template on the desktop app	Выбор шаблона доступен в программе для компьютера
+	Merge to Printer	Слияние на принтер
+	Merge to New Document	Слияние в новый документ
+	Open With shows your system's list of apps to choose from. Save As saves a copy.	«Открыть с помощью» покажет список программ. «Сохранить как» сохранит копию.
+	Word sources	Источники Word
+	Imported {n} sources	Импортировано источников: {n}
+	The selection changed before the embedded file could be saved. Select the object and try again.	Выделение изменилось раньше, чем вложенный файл сохранился. Выделите объект и повторите.
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Недостающих шрифтов документа нет в бесплатном доступе.
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	Вместо недостающего шрифта показан другой, поэтому текст может выглядеть иначе. Загрузка бесплатная.
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	У шрифтов есть условия лицензии: прочитайте их на странице загрузки.
+	Solid	Сплошная
+	Dash	Штрих
+	Round Dot	Круглые точки
+	Square Dot	Квадратные точки
+	Dash Dot	Штрихпунктир
+	Long Dash	Длинный штрих
+	Long Dash Dot	Длинный штрих с точкой
+	Long Dash Dot Dot	Длинный штрих с двумя точками
+	System Dash	Мелкий штрих
+	System Dash Dot	Мелкий штрих с точкой
+	System Dash Dot Dot	Мелкий штрих с двумя точками
+	Flat	Плоский
+	Round	Круглый
+	Rounded	Скруглённый
+	Ink to Math	Рукописная формула
+	Fit One Page	На одну страницу
+	Update Generated Lists	Обновить списки
+	Block Authors	Заблокировать авторов
+	Couldn't turn on downloading: {error}	Не удалось включить загрузку: {error}
+	Language packs come from a test source: {source}	Языковые пакеты берутся из тестового источника: {source}
+	Language packs need the font store folder, and there is none on this computer.	Для языковых пакетов нужна папка хранилища, а её нет.
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	В документе есть то, чего нет в Markdown. При правке здесь оно исчезнет; отмена вернёт его.
+	Couldn't show the app chooser ({error}). Use Save As instead.	Не удалось показать список программ ({error}). Используйте «Сохранить как».
+	Document background	Фон документа
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Только на экране: печать и экспорт не меняются. Тёмная страница и цвета режима чтения важнее.
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Только на экране. Субпиксельное сглаживание делает буквы чётче, но с лёгкой цветной каймой и рисуется дольше. Печать и экспорт не меняются.
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Файл со своими словами (.dic или обычный текст), дополняет основной словарь.
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Вкл.: перед словами, вставленными сразу после . ! или ?, добавляется пробел. Выключите, чтобы вставлять код, адреса и данные как есть.
+	Complex-script font	Шрифт сложных письменностей
+	East Asian font	Восточноазиатский шрифт
+	Complex-script size	Размер (сложные письменности)
+	Complex-script bold	Полужирный (сложные письменности)
+	Complex-script italic	Курсив (сложные письменности)
+	Kerning for fonts	Кернинг
+	Emphasis mark	Знак выделения
+	Snap to grid	Привязка к сетке
+	Symbol font	Символьный шрифт
+	Character border	Рамка знака
+	Hidden in web view	Скрыт в веб-режиме
+	Don't check spelling or grammar	Не проверять правописание
+	Right-to-left text	Текст справа налево
+	Complex script	Сложная письменность
+	Complex-script language	Язык сложной письменности
+	East Asian language	Восточноазиатский язык
+	East Asian theme font	Восточноазиатский шрифт темы
+	East Asian typography	Восточноазиатская типографика
+	Text effects	Эффекты текста
+	Ligatures	Лигатуры
+	Linked style	Связанный стиль
+	Left indent (characters)	Отступ слева (знаки)
+	Right indent (characters)	Отступ справа (знаки)
+	First line (characters)	Первая строка (знаки)
+	Space before (lines)	Интервал перед (строки)
+	Space after (lines)	Интервал после (строки)
+	Automatic space before	Автоматический интервал перед
+	Automatic space after	Автоматический интервал после
+	Adjust right indent for document grid	Подгонять правый отступ под сетку
+	Text alignment	Выравнивание текста
+	Kinsoku line breaking	Перенос строк кинсоку
+	Break Latin words at line end	Переносить латинские слова в конце строки
+	Hanging punctuation	Висячая пунктуация
+	Compress punctuation at line start	Сжимать пунктуацию в начале строки
+	Space between East Asian and Latin text	Пробел между восточноазиатским текстом и латиницей
+	Space between East Asian text and numbers	Пробел между восточноазиатским текстом и числами
+	List item level	Уровень элемента списка
+	Dot above	Точка сверху
+	Comma above	Запятая сверху
+	Circle above	Кружок сверху
+	Dot below	Точка снизу
+	Auto orientation	Как в документе
+	Booklet (left binding)	Брошюра (переплёт слева)
+	Booklet (right binding)	Брошюра (переплёт справа)
+	No Scaling	Без масштабирования
+	OpenDocument Text Template (*.ott)	Шаблон OpenDocument (*.ott)
+	Flat OpenDocument Text (*.fodt)	OpenDocument одним файлом XML (*.fodt)
+	Print page settings	Параметры печати
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	Отмена не подтверждена: принтер может ещё обрабатывать задание. Если оно видно в очереди печати, отмените его там.
+	WordCraft document	Документ AI Текст
+	Paste as Nested Table	Вставить как вложенную таблицу
+	Change to Level {n}	Уровень {n}
+	Delete Blank Paragraphs in the Whole Document	Удалить пустые абзацы во всём документе
+	Remove Leading Spaces in the Whole Document	Удалить пробелы в начале абзацев во всём документе
+	Remove Extra Spaces in the Whole Document	Удалить лишние пробелы во всём документе
+	Brightness, contrast and sharpness	Яркость, контраст и резкость
+	Brighter +20%	Светлее +20%
+	Darker −20%	Темнее −20%
+	More Contrast +20%	Контрастнее +20%
+	Less Contrast −20%	Меньше контраста −20%
+	Saturation and recolor	Насыщенность и перекраска
+	Full Saturation 100%	Обычная насыщенность 100%
+	Muted 50%	Приглушённо 50%
+	Gray 0%	Серое 0%
+	Vivid 200%	Ярко 200%
+	Picture transparency	Прозрачность рисунка
+	Simple Frame	Простая рамка
+	Thick Frame	Толстая рамка
+	Soft Edge	Мягкие края
+	Frame	Рамка
+	Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately.	Обновляет списки рисунков, таблиц и формул, список литературы и указатели. Оглавление обновляется отдельно.
+	Word Template	Шаблон Word
+	Word Macro-Enabled Template	Шаблон Word с макросами
+	Plain Text	Обычный текст
+	Web Page	Веб-страница
+	Rich Text Format	Текст RTF
+	OpenDocument Text	Текст OpenDocument
+	OpenDocument Text Template	Шаблон OpenDocument
+	Flat OpenDocument Text	OpenDocument одним файлом XML
+	PNG Image	Рисунок PNG
+	Escape	Esc
+	Slow	Медленно
+	Grammar	Грамматика
+	Hand (Hold)	Рука (удерживать)
+	Zoom In (Hold)	Увеличить (удерживать)
+	Zoom Out (Hold)	Уменьшить (удерживать)
+	Rotate View (Hold)	Повернуть вид (удерживать)
+	Opacity 1	Непрозрачность 1
+	Opacity 2	Непрозрачность 2
+	Opacity 3	Непрозрачность 3
+	Opacity 4	Непрозрачность 4
+	Opacity 5	Непрозрачность 5
+	Opacity 6	Непрозрачность 6
+	Opacity 7	Непрозрачность 7
+	Opacity 8	Непрозрачность 8
+	Opacity 9	Непрозрачность 9
+	Opacity 0	Непрозрачность 0
+	Flow or Fill 1	Нажим или заливка 1
+	Flow or Fill 2	Нажим или заливка 2
+	Flow or Fill 3	Нажим или заливка 3
+	Flow or Fill 4	Нажим или заливка 4
+	Flow or Fill 5	Нажим или заливка 5
+	Flow or Fill 6	Нажим или заливка 6
+	Flow or Fill 7	Нажим или заливка 7
+	Flow or Fill 8	Нажим или заливка 8
+	Flow or Fill 9	Нажим или заливка 9
+	Flow or Fill 0	Нажим или заливка 0
+	Fit on Screen	По размеру экрана
+	Fill Screen	Заполнить экран
+	Print Size	Размер при печати
+	Fit Artboard on Screen	Монтажная область по экрану
+	Fit Layer(s) on Screen	Слой (слои) по экрану
+	Rotate View Clockwise	Повернуть вид по часовой стрелке
+	Rotate View Counterclockwise	Повернуть вид против часовой стрелки
+	Reset Rotation	Сбросить поворот
+	New Guide…	Новая направляющая…
+	Delete Guide	Удалить направляющую
+	Unlock Guides	Разблокировать направляющие
+	Resize Column…	Ширина столбца…
+	Move Column Left	Столбец левее
+	Move Column Right	Столбец правее
+	Show or Hide Panels	Показать или скрыть панели
+	Show or Hide Panels Except Tools	Показать или скрыть панели, кроме инструментов
+	Next Pane	Следующая область
+	Previous Pane	Предыдущая область
+	Focus Menu Bar	Перейти в строку меню
+	Next Tool Window	Следующее окно инструментов
+	Previous Tool Window	Предыдущее окно инструментов
+	Quit	Выход
+	Tile All Vertically	Все окна по вертикали
+	Tile All Horizontally	Все окна по горизонтали
+	Consolidate All to Tabs	Объединить всё во вкладки
+	Float in Window	Отдельное окно
+	Float All in Windows	Все окна отдельно
+	New Window for Document	Новое окно документа
+	Match Zoom	Согласовать масштаб
+	Match Location	Согласовать положение
+	Match Rotation	Согласовать поворот
+	Match All	Согласовать всё
+	Float Tab Group	Открепить группу вкладок
+	Move Panel To…	Переместить панель…
+	Move Group To…	Переместить группу…
+	Close Other Panels in Group	Закрыть остальные панели группы
+	Close Tab Group	Закрыть группу вкладок
+	Move Group Up	Переместить группу вверх
+	Move Group Down	Переместить группу вниз
+	Reset Workspace	Сбросить рабочую среду
+	Delete Workspace…	Удалить рабочую среду…
+	Lock Workspace	Заблокировать рабочую среду
+	Save Workspace Changes	Сохранить изменения рабочей среды
+	Edit Workspaces…	Изменить рабочие среды…
+	Hide Section	Скрыть раздел
+	Fold Section	Свернуть раздел
+	Unfold Section	Развернуть раздел
+	Pin Section	Закрепить раздел
+	Unpin Section	Открепить раздел
+	Move Section Up	Переместить раздел вверх
+	Move Section Down	Переместить раздел вниз
+	Reset Sections	Сбросить разделы
+	Dissolve	Растворение
+	Behind	Сзади
+	Pass Through	Пропустить
+	Linear Dodge	Линейный осветлитель
+	Next Blend Mode	Следующий режим наложения
+	Previous Blend Mode	Предыдущий режим наложения
+	Move to Start	В начало
+	Move to End	В конец
+	Move to Top	Вверх
+	Move to Bottom	Вниз
+	Back	Назад
+	New Group…	Новая группа…
+	Replace…	Заменить…
+	Show Folder	Показать папку
+	Standard Screen Mode	Стандартный режим экрана
+	Full Screen Mode With Menu Bar	Весь экран с панелью меню
+	Focus Screen Mode	Режим без лишнего
+	Immersive Screen Mode	Полный экран без панелей
+	Cycle Screen Mode	Переключить режим экрана
+	Cycle Screen Mode Backwards	Предыдущий режим экрана
+	Remove from Recent	Удалить из недавних
+	Align Left Edges	Выровнять по левому краю
+	Align Horizontal Centers	Выровнять по центру по горизонтали
+	Align Right Edges	Выровнять по правому краю
+	Align Top Edges	Выровнять по верхнему краю
+	Align Vertical Centers	Выровнять по центру по вертикали
+	Align Bottom Edges	Выровнять по нижнему краю
+	Distribute Top Edges	Распределить по верхним краям
+	Distribute Vertical Centers	Распределить по центрам по вертикали
+	Distribute Bottom Edges	Распределить по нижним краям
+	Distribute Left Edges	Распределить по левым краям
+	Distribute Horizontal Centers	Распределить по центрам по горизонтали
+	Distribute Right Edges	Распределить по правым краям
+	Distribute Horizontally	Распределить по горизонтали
+	Distribute Vertically	Распределить по вертикали
+	Commit	Применить
+	Segment	Сегмент
+	Show Tints/Shades	Показать оттенки/тени
+	Show Warm/Cool	Показать тёплые/холодные
+	Show Vivid/Muted	Показать яркие/приглушённые
+	Save Colors as Swatches	Сохранить цвета как образцы
+	Color Guide Options…	Параметры цветового гида…
+	Hue Cube	Куб цветового тона
+	Brightness Cube	Куб яркости
+	Color Wheel	Цветовой круг
+	Grayscale Slider	Ползунок градаций серого
+	RGB Sliders	Ползунки RGB
+	HSB Sliders	Ползунки HSB
+	CMYK Sliders	Ползунки CMYK
+	Lab Sliders	Ползунки Lab
+	Web Color Sliders	Ползунки web-цветов
+	Copy Color as HTML	Копировать цвет как HTML
+	Copy Color's Hex Code	Копировать шестнадцатеричный код цвета
+	RGB Spectrum	Спектр RGB
+	CMYK Spectrum	Спектр CMYK
+	Grayscale Ramp	Шкала градаций серого
+	Current Colors	Текущие цвета
+	Make Ramp Web Safe	Сделать шкалу безопасной для web
+	Hide Options	Скрыть параметры
+	Show Recent Colors	Показывать недавние цвета
+	Complement	Дополнительный
+	Create New Swatch…	Создать новый образец…
+	Show Options	Показать параметры
+	New Color Sampler…	Новая проба цвета…
+	Delete Color Sampler	Удалить пробу цвета
+	Clear All Color Samplers	Удалить все пробы цвета
+	New Swatch Group…	Новая группа образцов…
+	Import Swatches…	Импортировать образцы…
+	Replace Swatches…	Заменить образцы…
+	Export Swatches…	Экспортировать образцы…
+	Export Swatches as ACT…	Экспортировать образцы в ACT…
+	Export Swatches for Exchange…	Экспортировать образцы для обмена…
+	Reset Swatches	Восстановить образцы
+	Signed in	Вход выполнен
+	Signed out	Вход не выполнен
+	Connecting to your cloud account…	Подключение к облаку…
+	No cloud account is linked yet.	Облако ещё не подключено.
+	Link a cloud account	Подключить облако
+	Starting…	Запуск…
+	Finish linking in your browser.	Завершите подключение в браузере.
+	Waiting for your browser…	Ждём браузер…
+	Open in browser	Открыть в браузере
+	Copy link	Копировать ссылку
+	Work together	Совместная работа
+	Open a conversation about this document	Открыть обсуждение этого документа
+	Loading…	Загрузка…
+	Shared with me	Доступные мне
+	Shared with you	Доступные вам
+	Save to the cloud	Сохранить в облако
+	This cloud account cannot detect a save that would overwrite somebody else's changes.	Это облако не заметит, если сохранение затрёт чужие изменения.
+	Your own changes are still open here. Reloading replaces them with the stored copy.	Здесь открыты ваши изменения. При перезагрузке их заменит сохранённая копия.
+	Reload from the cloud	Загрузить из облака заново
+	Open chat	Открыть чат
+	Cloud storage	Облачное хранилище
+	Show Alternates	Показать варианты
+	About {app}	О программе {app}
+	Hide {app}	Скрыть {app}
+	Quit {app}	Выйти из {app}
+	New Set…	Новый набор…
+	Summarize…	Сводка…
+	Let AI agents such as Claude, Cursor or LM Studio use the Craft apps through MCP.	Разрешить ИИ-агентам управлять программами через MCP.
+	Choose AI models and services for AI tools such as Generative Fill.	Выбор моделей для инструментов с ИИ.
+	Add a sticky note	Добавить стикер
+	Add a text box	Добавить текстовое поле
+	Add a callout	Добавить выноску
+	Attach file	Прикрепить файл
+	Highlight	Света
+	Freehand-Highlight	Выделение от руки
+	Squiggly underline	Волнистое подчеркивание
+	Insert text	Вставить текст
+	Replace text	Заменить текст
+	Connected lines	Соединённые линии
+	Cloud	Облако
+	New Annotation...	Новая заметка…
+	Cursor chat	Чат у курсора
+	Stop following	Не следить
+	Reset Section	Сбросить раздел
