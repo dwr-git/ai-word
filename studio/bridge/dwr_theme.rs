@@ -172,6 +172,9 @@ pub fn recolor(def: &mut ThemeDef) {
     for (t, c) in &mut def.pins.dark.colors {
         *c = token(*t, *c);
     }
+    // Сильный акцент здесь — боковая полоса страницы «Файл» во всю высоту: спокойнее, чем кнопки.
+    def.pins.dark.colors.insert(ColorToken::AccentStrong, Rgba([0x3F, 0x42, 0xA8, 0xFF]));
+    def.pins.dark.colors.insert(ColorToken::TextOnStrong, Rgba([0xFF; 4]));
     for app in def.apps.values_mut() {
         for (t, c) in &mut app.pins.dark.colors {
             *c = token(*t, *c);
