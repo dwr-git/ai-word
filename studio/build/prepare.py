@@ -360,6 +360,50 @@ for f in (cat, cat.with_name('common.tsv')):
     f.write_text('\n'.join(lines), encoding='utf-8')
 done.append(f'+ переводы: название в {changed} строках, добавлено наших строк: {added}')
 
+# === Фирменная тема внутри редактора ===
+
+# Фирменная тема внутри редактора (studio/bridge/dwr_theme.rs, один на все наши программы): тёмная тема получает
+# тёмно-синие поверхности и фиолетовый акцент панели помощника, пока на странице выбрана «Фирменная».
+U = 'crates/ui-egui/src/'
+shutil.copyfile(ROOT / 'studio/bridge/dwr_theme.rs', ROOT / U / 'dwr_theme.rs')
+edit(U + 'lib.rs', 'pub mod theme;\n', 'pub mod theme;\npub mod dwr_theme;\n', 'фирменная тема: модуль')
+PAGE_BRAND = 'eframe::web_sys::window().and_then(|w| w.document()).and_then(|d| d.document_element()).is_some_and(|e| e.class_name().split_whitespace().any(|c| c == "studio-brand"))'
+
+
+def brand_tokens(path, keep=(), **kinds):
+    """Метод Tokens::brand(): каждое поле-цвет перекрашивается само (auto), кроме перечисленных."""
+    s = (ROOT / path).read_text(encoding='utf-8')
+    body = s.split('pub struct Tokens {', 1)[1].split('\n}', 1)[0]
+    fields = [l.split(':')[0].replace('pub', '').strip() for l in body.splitlines() if l.strip().startswith('pub ') and l.strip().endswith(': Color32,')]
+    how = {f: k for k, fs in kinds.items() for f in fs}
+    lost = [f for f in list(how) + list(keep) if f not in fields]
+    if lost or len(fields) < 15:
+        stop(path, 'фирменная тема: цвета', f'нет полей: {lost}, всего {len(fields)}')
+    fixed = {'solid': 'crate::dwr_theme::VIOLET', 'hover': 'crate::dwr_theme::VIOLET_HOVER', 'white': 'Color32::WHITE'}
+    rows = ''.join(f'            {f}: ' + (fixed.get(how.get(f)) or f'crate::dwr_theme::{how.get(f, "auto")}(self.{f})') + ',\n' for f in fields if f not in keep)
+    (ROOT / path).write_text(s + f"""
+impl Tokens {{
+    /// Эти же цвета в фирменной теме (crate::dwr_theme).
+    pub(crate) fn brand(self) -> Self {{
+        Tokens {{
+{rows}            ..self
+        }}
+    }}
+}}
+""", encoding='utf-8')
+    done.append(f'+ фирменная тема: {len(fields)} цветов')
+
+
+edit(U + 'app.rs', '        env.sizes = std::sync::Arc::clone(&APP_SIZES);\n        env\n', """        env.sizes = std::sync::Arc::clone(&APP_SIZES);
+        if crate::dwr_theme::on()
+            && let Some(def) = crate::dwr_theme::theme(craft::theme::ThemeId::suite_default().as_str())
+        {
+            env = env.library_theme(def);
+        }
+        env
+""", 'фирменная тема: корень')
+edit(W + 'web.rs', '    fn raw_input_hook(&mut self, ctx: &egui::Context, raw: &mut egui::RawInput) {\n', '    fn raw_input_hook(&mut self, ctx: &egui::Context, raw: &mut egui::RawInput) {\n        if wordcraft_ui_egui::dwr_theme::set(' + PAGE_BRAND + ') {\n            ctx.request_repaint();\n        }\n', 'фирменная тема: со страницы')
+
 print('prepare.py:', NAME)
 for d in done:
     print('  ', d)
