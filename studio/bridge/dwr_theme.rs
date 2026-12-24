@@ -196,7 +196,7 @@ pub fn recolor(def: &mut ThemeDef) {
         *c = token(*t, *c);
     }
     // Сильный акцент здесь — боковая полоса страницы «Файл» во всю высоту: спокойнее, чем кнопки.
-    def.pins.dark.colors.insert(ColorToken::AccentStrong, Rgba([0x36, 0x2F, 0x57, 0xFF]));
+    def.pins.dark.colors.insert(ColorToken::AccentStrong, Rgba([0x2D, 0x2B, 0x33, 0xFF]));
     def.pins.dark.colors.insert(ColorToken::TextOnStrong, Rgba([0xFF; 4]));
     // Подписи-ссылки: цвет, посчитанный из зерна акцента, на тёмном читался бы плохо.
     def.pins.dark.colors.entry(ColorToken::AccentText).or_insert(Rgba([0xC0, 0xB4, 0xF2, 0xFF]));
